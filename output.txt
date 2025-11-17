@@ -1,0 +1,2 @@
+Goto error in state 7 for symbol <BlockItem>
+Available entries in state 7: State 7 available transitions: IDENFR->s4, IFTK->s6, PRINTFTK->s5, RBRACE->r2, <Stmt>->g9
